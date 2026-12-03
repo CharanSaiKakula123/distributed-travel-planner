@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+venv/
+env/
+ENV/
+env.venv/
+.venv/
+
+# Virtual environments
+.venv/
+venv/
+
+# IDE / Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+logs/
+
+# Build / dist
+dist/
+build/
+*.egg-info/
+
+# Test coverage
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Docker
+.dockerignore
+
+# MinIO data
+minio_data/

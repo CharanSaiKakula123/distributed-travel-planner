@@ -18,8 +18,14 @@ GET /trips/{trip_id}:
 from fastapi import APIRouter, HTTPException
 from uuid import uuid4
 import json
+import sys
+import os
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 from api.models.schemas import TripCreateRequest, TripResponse, TripStatusResponse
 from api.services import db, rabbitmq
+from aggregator.aggregator import aggregate
 
 router = APIRouter()
 
@@ -58,13 +64,27 @@ def create_trip(request: TripCreateRequest):
 
 @router.get("/trips/{trip_id}", response_model=TripStatusResponse)
 def get_trip_status(trip_id: str):
-    """Retrieve trip status, task results, and itinerary if complete."""
+    """Retrieve trip status, task results, and itinerary if complete.
+
+    Auto-triggers aggregation when all 4 worker tasks are completed
+    but no itinerary has been generated yet.
+    """
     trip = db.get_trip(trip_id)
     if not trip:
         raise HTTPException(status_code=404, detail=f"Trip {trip_id} not found")
 
     task_results = db.get_task_results(trip_id)
     itinerary = db.get_itinerary(trip_id)
+
+    # Auto-trigger aggregation if all tasks completed but no itinerary yet
+    if itinerary is None:
+        all_completed = all(
+            r.get("status") == "completed"
+            for r in (task_results or {}).values()
+        )
+        if all_completed and len(task_results or {}) == len(TASK_TYPES):
+            aggregate(trip_id)
+            itinerary = db.get_itinerary(trip_id)
 
     return TripStatusResponse(
         trip_id=trip["id"],

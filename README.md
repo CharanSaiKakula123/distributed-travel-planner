@@ -241,34 +241,6 @@ This starts all services including the API and frontend.
 
 Swagger UI: http://localhost:8000/docs
 
-## Testing
-
-### Unit Tests
-
-```bash
-pip install pytest
-python3 -m pytest tests/unit/ -v
-```
-
-### Performance Benchmarks
-
-```bash
-python3 scripts/run_benchmarks.py --num-trips 10 --output results.csv
-```
-
-Run with different worker replica counts (1, 2, 4) via Docker Compose scaling to compare performance.
-
-### Worker Scaling
-
-```bash
-# Scale hotel workers to 2 replicas
-docker compose up -d --scale hotel_worker=2
-
-# Scale all workers to 4 replicas each
-docker compose up -d --scale transportation_worker=4 --scale hotel_worker=4 \
-  --scale restaurant_worker=4 --scale attraction_worker=4
-```
-
 ## Distributed Computing Concepts Demonstrated
 
 1. **Independent task processing** — 4 separate worker types, each consuming from its own RabbitMQ queue
@@ -286,7 +258,3 @@ The curated dataset covers 24 US and international cities with:
 - 110 attractions
 
 All data is sample demonstration data stored in PostgreSQL and MinIO.
-
-## License
-
-Academic project for CSCI 5253.

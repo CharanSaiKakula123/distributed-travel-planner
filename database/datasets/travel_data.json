@@ -4,393 +4,2693 @@
       "city": "New York",
       "country": "USA",
       "transportation": [
-        {"origin": "Chicago", "destination": "New York", "mode": "flight", "price": 180, "duration_hours": 2},
-        {"origin": "Boston", "destination": "New York", "mode": "train", "price": 45, "duration_hours": 4},
-        {"origin": "Philadelphia", "destination": "New York", "mode": "bus", "price": 25, "duration_hours": 2}
+        {
+          "origin": "Chicago",
+          "destination": "New York",
+          "mode": "flight",
+          "price": 180,
+          "duration_hours": 2
+        },
+        {
+          "origin": "Boston",
+          "destination": "New York",
+          "mode": "train",
+          "price": 45,
+          "duration_hours": 4
+        },
+        {
+          "origin": "Philadelphia",
+          "destination": "New York",
+          "mode": "bus",
+          "price": 25,
+          "duration_hours": 2
+        }
       ],
       "hotels": [
-        {"name": "The Plaza", "price_per_night": 450, "rating": 4.8, "type": "luxury"},
-        {"name": "Hotel Chelsea", "price_per_night": 180, "rating": 4.2, "type": "boutique"},
-        {"name": "Pod 51", "price_per_night": 120, "rating": 4.0, "type": "budget"},
-        {"name": "Yotel NYC", "price_per_night": 160, "rating": 4.3, "type": "mid-range"}
+        {
+          "name": "The Plaza",
+          "price_per_night": 450,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Chelsea",
+          "price_per_night": 180,
+          "rating": 4.2,
+          "type": "boutique"
+        },
+        {
+          "name": "Pod 51",
+          "price_per_night": 120,
+          "rating": 4.0,
+          "type": "budget"
+        },
+        {
+          "name": "Yotel NYC",
+          "price_per_night": 160,
+          "rating": 4.3,
+          "type": "mid-range"
+        },
+        {
+          "name": "The St. Regis New York",
+          "price_per_night": 650,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "Ace Hotel New York",
+          "price_per_night": 200,
+          "rating": 4.3,
+          "type": "boutique"
+        },
+        {
+          "name": "YOTEL New York",
+          "price_per_night": 140,
+          "rating": 4.1,
+          "type": "mid-range"
+        }
       ],
       "restaurants": [
-        {"name": "Le Bernardin", "cuisine": "seafood", "price_level": 4, "rating": 4.9, "estimated_cost": 120},
-        {"name": "Joe's Pizza", "cuisine": "italian", "price_level": 1, "rating": 4.4, "estimated_cost": 15},
-        {"name": "Shake Shack", "cuisine": "american", "price_level": 1, "rating": 4.2, "estimated_cost": 12},
-        {"name": "Momofuku", "cuisine": "asian", "price_level": 3, "rating": 4.5, "estimated_cost": 65},
-        {"name": "Katz's Delicatessen", "cuisine": "american", "price_level": 2, "rating": 4.3, "estimated_cost": 25}
+        {
+          "name": "Le Bernardin",
+          "cuisine": "seafood",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 120
+        },
+        {
+          "name": "Joe's Pizza",
+          "cuisine": "italian",
+          "price_level": 1,
+          "rating": 4.4,
+          "estimated_cost": 15
+        },
+        {
+          "name": "Shake Shack",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.2,
+          "estimated_cost": 12
+        },
+        {
+          "name": "Momofuku",
+          "cuisine": "asian",
+          "price_level": 3,
+          "rating": 4.5,
+          "estimated_cost": 65
+        },
+        {
+          "name": "Katz's Delicatessen",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.3,
+          "estimated_cost": 25
+        },
+        {
+          "name": "Eleven Madison Park",
+          "cuisine": "american",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 250
+        },
+        {
+          "name": "Katz's Delicatessen",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.3,
+          "estimated_cost": 25
+        },
+        {
+          "name": "Russ & Daughters",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 30
+        }
       ],
       "attractions": [
-        {"name": "Statue of Liberty", "category": "museum", "entry_cost": 25, "rating": 4.7, "duration_hours": 3},
-        {"name": "Central Park", "category": "outdoor", "entry_cost": 0, "rating": 4.8, "duration_hours": 3},
-        {"name": "Metropolitan Museum of Art", "category": "museum", "entry_cost": 30, "rating": 4.8, "duration_hours": 4},
-        {"name": "Empire State Building", "category": "attraction", "entry_cost": 44, "rating": 4.5, "duration_hours": 2},
-        {"name": "Brooklyn Bridge", "category": "outdoor", "entry_cost": 0, "rating": 4.6, "duration_hours": 2}
+        {
+          "name": "Statue of Liberty",
+          "category": "museum",
+          "entry_cost": 25,
+          "rating": 4.7,
+          "duration_hours": 3
+        },
+        {
+          "name": "Central Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.8,
+          "duration_hours": 3
+        },
+        {
+          "name": "Metropolitan Museum of Art",
+          "category": "museum",
+          "entry_cost": 30,
+          "rating": 4.8,
+          "duration_hours": 4
+        },
+        {
+          "name": "Empire State Building",
+          "category": "attraction",
+          "entry_cost": 44,
+          "rating": 4.5,
+          "duration_hours": 2
+        },
+        {
+          "name": "Brooklyn Bridge",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 2
+        },
+        {
+          "name": "9/11 Memorial & Museum",
+          "category": "museum",
+          "entry_cost": 26,
+          "rating": 4.8,
+          "duration_hours": 3
+        },
+        {
+          "name": "Top of the Rock",
+          "category": "attraction",
+          "entry_cost": 42,
+          "rating": 4.5,
+          "duration_hours": 2
+        },
+        {
+          "name": "High Line",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 2
+        }
       ]
     },
     {
       "city": "Chicago",
       "country": "USA",
       "transportation": [
-        {"origin": "New York", "destination": "Chicago", "mode": "flight", "price": 200, "duration_hours": 2.5},
-        {"origin": "Milwaukee", "destination": "Chicago", "mode": "bus", "price": 20, "duration_hours": 2},
-        {"origin": "Indianapolis", "destination": "Chicago", "mode": "train", "price": 50, "duration_hours": 5}
+        {
+          "origin": "New York",
+          "destination": "Chicago",
+          "mode": "flight",
+          "price": 200,
+          "duration_hours": 2.5
+        },
+        {
+          "origin": "Milwaukee",
+          "destination": "Chicago",
+          "mode": "bus",
+          "price": 20,
+          "duration_hours": 2
+        },
+        {
+          "origin": "Indianapolis",
+          "destination": "Chicago",
+          "mode": "train",
+          "price": 50,
+          "duration_hours": 5
+        }
       ],
       "hotels": [
-        {"name": "The Langham", "price_per_night": 380, "rating": 4.9, "type": "luxury"},
-        {"name": "Hyatt Regency Chicago", "price_per_night": 220, "rating": 4.3, "type": "mid-range"},
-        {"name": "Freehand Chicago", "price_per_night": 110, "rating": 4.1, "type": "budget"},
-        {"name": "W Chicago", "price_per_night": 280, "rating": 4.4, "type": "boutique"}
+        {
+          "name": "The Langham",
+          "price_per_night": 380,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "Hyatt Regency Chicago",
+          "price_per_night": 220,
+          "rating": 4.3,
+          "type": "mid-range"
+        },
+        {
+          "name": "Freehand Chicago",
+          "price_per_night": 110,
+          "rating": 4.1,
+          "type": "budget"
+        },
+        {
+          "name": "W Chicago",
+          "price_per_night": 280,
+          "rating": 4.4,
+          "type": "boutique"
+        },
+        {
+          "name": "The Peninsula Chicago",
+          "price_per_night": 450,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "AC Hotel Chicago",
+          "price_per_night": 190,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "Freehand Chicago",
+          "price_per_night": 110,
+          "rating": 4.1,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Alinea", "cuisine": "american", "price_level": 4, "rating": 4.9, "estimated_cost": 150},
-        {"name": "Lou Malnati's", "cuisine": "american", "price_level": 2, "rating": 4.4, "estimated_cost": 25},
-        {"name": "Girl & the Goat", "cuisine": "american", "price_level": 3, "rating": 4.6, "estimated_cost": 70},
-        {"name": "Portillo's", "cuisine": "american", "price_level": 1, "rating": 4.3, "estimated_cost": 15}
+        {
+          "name": "Alinea",
+          "cuisine": "american",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 150
+        },
+        {
+          "name": "Lou Malnati's",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 25
+        },
+        {
+          "name": "Girl & the Goat",
+          "cuisine": "american",
+          "price_level": 3,
+          "rating": 4.6,
+          "estimated_cost": 70
+        },
+        {
+          "name": "Portillo's",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.3,
+          "estimated_cost": 15
+        },
+        {
+          "name": "Girl & the Goat",
+          "cuisine": "american",
+          "price_level": 3,
+          "rating": 4.6,
+          "estimated_cost": 70
+        },
+        {
+          "name": "Portillo's",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.3,
+          "estimated_cost": 15
+        },
+        {
+          "name": "Giordano's",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.2,
+          "estimated_cost": 30
+        }
       ],
       "attractions": [
-        {"name": "Art Institute of Chicago", "category": "museum", "entry_cost": 25, "rating": 4.8, "duration_hours": 4},
-        {"name": "Millennium Park", "category": "outdoor", "entry_cost": 0, "rating": 4.7, "duration_hours": 2},
-        {"name": "Museum of Science and Industry", "category": "museum", "entry_cost": 22, "rating": 4.6, "duration_hours": 4},
-        {"name": "Navy Pier", "category": "attraction", "entry_cost": 15, "rating": 4.2, "duration_hours": 3},
-        {"name": "Lincoln Park Zoo", "category": "outdoor", "entry_cost": 0, "rating": 4.5, "duration_hours": 3}
+        {
+          "name": "Art Institute of Chicago",
+          "category": "museum",
+          "entry_cost": 25,
+          "rating": 4.8,
+          "duration_hours": 4
+        },
+        {
+          "name": "Millennium Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 2
+        },
+        {
+          "name": "Museum of Science and Industry",
+          "category": "museum",
+          "entry_cost": 22,
+          "rating": 4.6,
+          "duration_hours": 4
+        },
+        {
+          "name": "Navy Pier",
+          "category": "attraction",
+          "entry_cost": 15,
+          "rating": 4.2,
+          "duration_hours": 3
+        },
+        {
+          "name": "Lincoln Park Zoo",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "Skydeck Chicago",
+          "category": "attraction",
+          "entry_cost": 35,
+          "rating": 4.4,
+          "duration_hours": 2
+        },
+        {
+          "name": "Shedd Aquarium",
+          "category": "attraction",
+          "entry_cost": 40,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "Garfield Park Conservatory",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 2
+        }
       ]
     },
     {
       "city": "San Francisco",
       "country": "USA",
       "transportation": [
-        {"origin": "Los Angeles", "destination": "San Francisco", "mode": "flight", "price": 130, "duration_hours": 1.5},
-        {"origin": "Sacramento", "destination": "San Francisco", "mode": "bus", "price": 30, "duration_hours": 2}
+        {
+          "origin": "Los Angeles",
+          "destination": "San Francisco",
+          "mode": "flight",
+          "price": 130,
+          "duration_hours": 1.5
+        },
+        {
+          "origin": "Sacramento",
+          "destination": "San Francisco",
+          "mode": "bus",
+          "price": 30,
+          "duration_hours": 2
+        }
       ],
       "hotels": [
-        {"name": "Fairmont San Francisco", "price_per_night": 420, "rating": 4.7, "type": "luxury"},
-        {"name": "Hotel Whitcomb", "price_per_night": 150, "rating": 4.0, "type": "budget"},
-        {"name": "Hilton San Francisco Union Square", "price_per_night": 250, "rating": 4.2, "type": "mid-range"}
+        {
+          "name": "Fairmont San Francisco",
+          "price_per_night": 420,
+          "rating": 4.7,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Whitcomb",
+          "price_per_night": 150,
+          "rating": 4.0,
+          "type": "budget"
+        },
+        {
+          "name": "Hilton San Francisco Union Square",
+          "price_per_night": 250,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "Four Seasons San Francisco",
+          "price_per_night": 480,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Nikko",
+          "price_per_night": 220,
+          "rating": 4.3,
+          "type": "mid-range"
+        },
+        {
+          "name": "HI San Francisco",
+          "price_per_night": 55,
+          "rating": 3.9,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Benu", "cuisine": "asian", "price_level": 4, "rating": 4.8, "estimated_cost": 180},
-        {"name": "Tartine Bakery", "cuisine": "american", "price_level": 1, "rating": 4.5, "estimated_cost": 12},
-        {"name": "Swan Oyster Depot", "cuisine": "seafood", "price_level": 3, "rating": 4.6, "estimated_cost": 55}
+        {
+          "name": "Benu",
+          "cuisine": "asian",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 180
+        },
+        {
+          "name": "Tartine Bakery",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 12
+        },
+        {
+          "name": "Swan Oyster Depot",
+          "cuisine": "seafood",
+          "price_level": 3,
+          "rating": 4.6,
+          "estimated_cost": 55
+        },
+        {
+          "name": "Benu",
+          "cuisine": "asian",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 180
+        },
+        {
+          "name": "Tartine Bakery",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 12
+        },
+        {
+          "name": "Swan Oyster Depot",
+          "cuisine": "seafood",
+          "price_level": 3,
+          "rating": 4.6,
+          "estimated_cost": 55
+        }
       ],
       "attractions": [
-        {"name": "Golden Gate Bridge", "category": "outdoor", "entry_cost": 0, "rating": 4.9, "duration_hours": 2},
-        {"name": "Alcatraz Island", "category": "museum", "entry_cost": 40, "rating": 4.7, "duration_hours": 3},
-        {"name": "de Young Museum", "category": "museum", "entry_cost": 20, "rating": 4.5, "duration_hours": 3},
-        {"name": "Fisherman's Wharf", "category": "attraction", "entry_cost": 0, "rating": 4.1, "duration_hours": 3}
+        {
+          "name": "Golden Gate Bridge",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.9,
+          "duration_hours": 2
+        },
+        {
+          "name": "Alcatraz Island",
+          "category": "museum",
+          "entry_cost": 40,
+          "rating": 4.7,
+          "duration_hours": 3
+        },
+        {
+          "name": "de Young Museum",
+          "category": "museum",
+          "entry_cost": 20,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "Fisherman's Wharf",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.1,
+          "duration_hours": 3
+        },
+        {
+          "name": "California Academy of Sciences",
+          "category": "museum",
+          "entry_cost": 40,
+          "rating": 4.7,
+          "duration_hours": 4
+        },
+        {
+          "name": "Coit Tower",
+          "category": "attraction",
+          "entry_cost": 12,
+          "rating": 4.2,
+          "duration_hours": 1
+        },
+        {
+          "name": "Lands End",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 3
+        }
       ]
     },
     {
       "city": "Los Angeles",
       "country": "USA",
       "transportation": [
-        {"origin": "San Francisco", "destination": "Los Angeles", "mode": "flight", "price": 120, "duration_hours": 1.5},
-        {"origin": "Las Vegas", "destination": "Los Angeles", "mode": "bus", "price": 35, "duration_hours": 5}
+        {
+          "origin": "San Francisco",
+          "destination": "Los Angeles",
+          "mode": "flight",
+          "price": 120,
+          "duration_hours": 1.5
+        },
+        {
+          "origin": "Las Vegas",
+          "destination": "Los Angeles",
+          "mode": "bus",
+          "price": 35,
+          "duration_hours": 5
+        }
       ],
       "hotels": [
-        {"name": "The Ritz-Carlton", "price_per_night": 450, "rating": 4.8, "type": "luxury"},
-        {"name": "Hotel Indigo", "price_per_night": 180, "rating": 4.2, "type": "mid-range"},
-        {"name": "USA Hostels", "price_per_night": 60, "rating": 3.5, "type": "budget"}
+        {
+          "name": "The Ritz-Carlton",
+          "price_per_night": 450,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Indigo",
+          "price_per_night": 180,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "USA Hostels",
+          "price_per_night": 60,
+          "rating": 3.5,
+          "type": "budget"
+        },
+        {
+          "name": "The Ritz-Carlton",
+          "price_per_night": 450,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Indigo",
+          "price_per_night": 180,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "USA Hostels",
+          "price_per_night": 60,
+          "rating": 3.5,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "n/naka", "cuisine": "asian", "price_level": 4, "rating": 4.9, "estimated_cost": 200},
-        {"name": "In-N-Out Burger", "cuisine": "american", "price_level": 1, "rating": 4.4, "estimated_cost": 10},
-        {"name": "Gjelina", "cuisine": "american", "price_level": 3, "rating": 4.5, "estimated_cost": 55}
+        {
+          "name": "n/naka",
+          "cuisine": "asian",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 200
+        },
+        {
+          "name": "In-N-Out Burger",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.4,
+          "estimated_cost": 10
+        },
+        {
+          "name": "Gjelina",
+          "cuisine": "american",
+          "price_level": 3,
+          "rating": 4.5,
+          "estimated_cost": 55
+        },
+        {
+          "name": "n/naka",
+          "cuisine": "asian",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 200
+        },
+        {
+          "name": "In-N-Out Burger",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.4,
+          "estimated_cost": 10
+        },
+        {
+          "name": "Gjelina",
+          "cuisine": "american",
+          "price_level": 3,
+          "rating": 4.5,
+          "estimated_cost": 55
+        }
       ],
       "attractions": [
-        {"name": "Getty Center", "category": "museum", "entry_cost": 20, "rating": 4.8, "duration_hours": 3},
-        {"name": "Griffith Observatory", "category": "museum", "entry_cost": 0, "rating": 4.7, "duration_hours": 3},
-        {"name": "Santa Monica Pier", "category": "outdoor", "entry_cost": 0, "rating": 4.3, "duration_hours": 3},
-        {"name": "Universal Studios", "category": "attraction", "entry_cost": 109, "rating": 4.5, "duration_hours": 7}
+        {
+          "name": "Getty Center",
+          "category": "museum",
+          "entry_cost": 20,
+          "rating": 4.8,
+          "duration_hours": 3
+        },
+        {
+          "name": "Griffith Observatory",
+          "category": "museum",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 3
+        },
+        {
+          "name": "Santa Monica Pier",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.3,
+          "duration_hours": 3
+        },
+        {
+          "name": "Universal Studios",
+          "category": "attraction",
+          "entry_cost": 109,
+          "rating": 4.5,
+          "duration_hours": 7
+        },
+        {
+          "name": "Getty Center",
+          "category": "museum",
+          "entry_cost": 20,
+          "rating": 4.8,
+          "duration_hours": 3
+        },
+        {
+          "name": "Griffith Observatory",
+          "category": "museum",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 3
+        },
+        {
+          "name": "Santa Monica Pier",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.3,
+          "duration_hours": 3
+        }
       ]
     },
     {
       "city": "Miami",
       "country": "USA",
       "transportation": [
-        {"origin": "New York", "destination": "Miami", "mode": "flight", "price": 250, "duration_hours": 3},
-        {"origin": "Orlando", "destination": "Miami", "mode": "bus", "price": 40, "duration_hours": 6}
+        {
+          "origin": "New York",
+          "destination": "Miami",
+          "mode": "flight",
+          "price": 250,
+          "duration_hours": 3
+        },
+        {
+          "origin": "Orlando",
+          "destination": "Miami",
+          "mode": "bus",
+          "price": 40,
+          "duration_hours": 6
+        }
       ],
       "hotels": [
-        {"name": "Fontainebleau Miami Beach", "price_per_night": 400, "rating": 4.6, "type": "luxury"},
-        {"name": "Holiday Inn Miami", "price_per_night": 160, "rating": 4.0, "type": "mid-range"},
-        {"name": "Freehand Miami", "price_per_night": 90, "rating": 4.1, "type": "budget"}
+        {
+          "name": "Fontainebleau Miami Beach",
+          "price_per_night": 400,
+          "rating": 4.6,
+          "type": "luxury"
+        },
+        {
+          "name": "Holiday Inn Miami",
+          "price_per_night": 160,
+          "rating": 4.0,
+          "type": "mid-range"
+        },
+        {
+          "name": "Freehand Miami",
+          "price_per_night": 90,
+          "rating": 4.1,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Jo's Stone Crab", "cuisine": "seafood", "price_level": 4, "rating": 4.7, "estimated_cost": 85},
-        {"name": "Versailles", "cuisine": "american", "price_level": 2, "rating": 4.4, "estimated_cost": 20},
-        {"name": "Zak the Baker", "cuisine": "american", "price_level": 1, "rating": 4.5, "estimated_cost": 15}
+        {
+          "name": "Jo's Stone Crab",
+          "cuisine": "seafood",
+          "price_level": 4,
+          "rating": 4.7,
+          "estimated_cost": 85
+        },
+        {
+          "name": "Versailles",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 20
+        },
+        {
+          "name": "Zak the Baker",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 15
+        }
       ],
       "attractions": [
-        {"name": "Perez Art Museum Miami", "category": "museum", "entry_cost": 16, "rating": 4.5, "duration_hours": 3},
-        {"name": "South Beach", "category": "outdoor", "entry_cost": 0, "rating": 4.6, "duration_hours": 4},
-        {"name": "Wynwood Walls", "category": "outdoor", "entry_cost": 0, "rating": 4.4, "duration_hours": 2},
-        {"name": "Vizcaya Museum and Gardens", "category": "museum", "entry_cost": 25, "rating": 4.6, "duration_hours": 3}
+        {
+          "name": "Perez Art Museum Miami",
+          "category": "museum",
+          "entry_cost": 16,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "South Beach",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 4
+        },
+        {
+          "name": "Wynwood Walls",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.4,
+          "duration_hours": 2
+        },
+        {
+          "name": "Vizcaya Museum and Gardens",
+          "category": "museum",
+          "entry_cost": 25,
+          "rating": 4.6,
+          "duration_hours": 3
+        }
       ]
     },
     {
       "city": "Las Vegas",
       "country": "USA",
       "transportation": [
-        {"origin": "Los Angeles", "destination": "Las Vegas", "mode": "flight", "price": 90, "duration_hours": 1},
-        {"origin": "Phoenix", "destination": "Las Vegas", "mode": "bus", "price": 45, "duration_hours": 6}
+        {
+          "origin": "Los Angeles",
+          "destination": "Las Vegas",
+          "mode": "flight",
+          "price": 90,
+          "duration_hours": 1
+        },
+        {
+          "origin": "Phoenix",
+          "destination": "Las Vegas",
+          "mode": "bus",
+          "price": 45,
+          "duration_hours": 6
+        }
       ],
       "hotels": [
-        {"name": "Bellagio", "price_per_night": 350, "rating": 4.7, "type": "luxury"},
-        {"name": "Excalibur", "price_per_night": 80, "rating": 3.8, "type": "budget"},
-        {"name": "Mandalay Bay", "price_per_night": 220, "rating": 4.3, "type": "mid-range"}
+        {
+          "name": "Bellagio",
+          "price_per_night": 350,
+          "rating": 4.7,
+          "type": "luxury"
+        },
+        {
+          "name": "Excalibur",
+          "price_per_night": 80,
+          "rating": 3.8,
+          "type": "budget"
+        },
+        {
+          "name": "Mandalay Bay",
+          "price_per_night": 220,
+          "rating": 4.3,
+          "type": "mid-range"
+        }
       ],
       "restaurants": [
-        {"name": "Joel Robuchon", "cuisine": "french", "price_level": 4, "rating": 4.9, "estimated_cost": 300},
-        {"name": "In-N-Out Burger", "cuisine": "american", "price_level": 1, "rating": 4.4, "estimated_cost": 10},
-        {"name": "Bacchanal Buffet", "cuisine": "american", "price_level": 2, "rating": 4.5, "estimated_cost": 55}
+        {
+          "name": "Joel Robuchon",
+          "cuisine": "french",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 300
+        },
+        {
+          "name": "In-N-Out Burger",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.4,
+          "estimated_cost": 10
+        },
+        {
+          "name": "Bacchanal Buffet",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 55
+        }
       ],
       "attractions": [
-        {"name": "Neon Museum", "category": "museum", "entry_cost": 20, "rating": 4.6, "duration_hours": 2},
-        {"name": "Fountains of Bellagio", "category": "outdoor", "entry_cost": 0, "rating": 4.7, "duration_hours": 1},
-        {"name": "High Roller", "category": "attraction", "entry_cost": 25, "rating": 4.4, "duration_hours": 1},
-        {"name": "Red Rock Canyon", "category": "outdoor", "entry_cost": 15, "rating": 4.6, "duration_hours": 4}
+        {
+          "name": "Neon Museum",
+          "category": "museum",
+          "entry_cost": 20,
+          "rating": 4.6,
+          "duration_hours": 2
+        },
+        {
+          "name": "Fountains of Bellagio",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 1
+        },
+        {
+          "name": "High Roller",
+          "category": "attraction",
+          "entry_cost": 25,
+          "rating": 4.4,
+          "duration_hours": 1
+        },
+        {
+          "name": "Red Rock Canyon",
+          "category": "outdoor",
+          "entry_cost": 15,
+          "rating": 4.6,
+          "duration_hours": 4
+        }
       ]
     },
     {
       "city": "Boston",
       "country": "USA",
       "transportation": [
-        {"origin": "New York", "destination": "Boston", "mode": "train", "price": 45, "duration_hours": 4},
-        {"origin": "Washington DC", "destination": "Boston", "mode": "bus", "price": 35, "duration_hours": 8}
+        {
+          "origin": "New York",
+          "destination": "Boston",
+          "mode": "train",
+          "price": 45,
+          "duration_hours": 4
+        },
+        {
+          "origin": "Washington DC",
+          "destination": "Boston",
+          "mode": "bus",
+          "price": 35,
+          "duration_hours": 8
+        }
       ],
       "hotels": [
-        {"name": "Four Seasons Boston", "price_per_night": 420, "rating": 4.9, "type": "luxury"},
-        {"name": "Boston Park Plaza", "price_per_night": 200, "rating": 4.2, "type": "mid-range"},
-        {"name": "Boston Common Hotel", "price_per_night": 130, "rating": 4.0, "type": "budget"}
+        {
+          "name": "Four Seasons Boston",
+          "price_per_night": 420,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "Boston Park Plaza",
+          "price_per_night": 200,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "Boston Common Hotel",
+          "price_per_night": 130,
+          "rating": 4.0,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Oleana", "cuisine": "mediterranean", "price_level": 3, "rating": 4.7, "estimated_cost": 60},
-        {"name": "Neptune Oyster", "cuisine": "seafood", "price_level": 3, "rating": 4.6, "estimated_cost": 50},
-        {"name": "Union Oyster House", "cuisine": "seafood", "price_level": 2, "rating": 4.1, "estimated_cost": 35}
+        {
+          "name": "Oleana",
+          "cuisine": "mediterranean",
+          "price_level": 3,
+          "rating": 4.7,
+          "estimated_cost": 60
+        },
+        {
+          "name": "Neptune Oyster",
+          "cuisine": "seafood",
+          "price_level": 3,
+          "rating": 4.6,
+          "estimated_cost": 50
+        },
+        {
+          "name": "Union Oyster House",
+          "cuisine": "seafood",
+          "price_level": 2,
+          "rating": 4.1,
+          "estimated_cost": 35
+        }
       ],
       "attractions": [
-        {"name": "Museum of Fine Arts", "category": "museum", "entry_cost": 27, "rating": 4.7, "duration_hours": 4},
-        {"name": "Boston Common", "category": "outdoor", "entry_cost": 0, "rating": 4.5, "duration_hours": 2},
-        {"name": "Freedom Trail", "category": "outdoor", "entry_cost": 0, "rating": 4.6, "duration_hours": 3},
-        {"name": "New England Aquarium", "category": "attraction", "entry_cost": 32, "rating": 4.3, "duration_hours": 3}
+        {
+          "name": "Museum of Fine Arts",
+          "category": "museum",
+          "entry_cost": 27,
+          "rating": 4.7,
+          "duration_hours": 4
+        },
+        {
+          "name": "Boston Common",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 2
+        },
+        {
+          "name": "Freedom Trail",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "New England Aquarium",
+          "category": "attraction",
+          "entry_cost": 32,
+          "rating": 4.3,
+          "duration_hours": 3
+        }
       ]
     },
     {
       "city": "Seattle",
       "country": "USA",
       "transportation": [
-        {"origin": "Portland", "destination": "Seattle", "mode": "train", "price": 35, "duration_hours": 3.5},
-        {"origin": "San Francisco", "destination": "Seattle", "mode": "flight", "price": 140, "duration_hours": 2}
+        {
+          "origin": "Portland",
+          "destination": "Seattle",
+          "mode": "train",
+          "price": 35,
+          "duration_hours": 3.5
+        },
+        {
+          "origin": "San Francisco",
+          "destination": "Seattle",
+          "mode": "flight",
+          "price": 140,
+          "duration_hours": 2
+        }
       ],
       "hotels": [
-        {"name": "Four Seasons Seattle", "price_per_night": 400, "rating": 4.8, "type": "luxury"},
-        {"name": "The Maxwell Hotel", "price_per_night": 170, "rating": 4.1, "type": "mid-range"},
-        {"name": "Green Tortoise Hostel", "price_per_night": 50, "rating": 3.6, "type": "budget"}
+        {
+          "name": "Four Seasons Seattle",
+          "price_per_night": 400,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "The Maxwell Hotel",
+          "price_per_night": 170,
+          "rating": 4.1,
+          "type": "mid-range"
+        },
+        {
+          "name": "Green Tortoise Hostel",
+          "price_per_night": 50,
+          "rating": 3.6,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Canlis", "cuisine": "american", "price_level": 4, "rating": 4.8, "estimated_cost": 120},
-        {"name": "Pike Place Chowder", "cuisine": "seafood", "price_level": 2, "rating": 4.4, "estimated_cost": 25},
-        {"name": "Maneki", "cuisine": "asian", "price_level": 2, "rating": 4.5, "estimated_cost": 30}
+        {
+          "name": "Canlis",
+          "cuisine": "american",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 120
+        },
+        {
+          "name": "Pike Place Chowder",
+          "cuisine": "seafood",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 25
+        },
+        {
+          "name": "Maneki",
+          "cuisine": "asian",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 30
+        }
       ],
       "attractions": [
-        {"name": "Space Needle", "category": "attraction", "entry_cost": 35, "rating": 4.4, "duration_hours": 2},
-        {"name": "Museum of Pop Culture", "category": "museum", "entry_cost": 30, "rating": 4.5, "duration_hours": 3},
-        {"name": "Discovery Park", "category": "outdoor", "entry_cost": 0, "rating": 4.7, "duration_hours": 3},
-        {"name": "Pike Place Market", "category": "attraction", "entry_cost": 0, "rating": 4.5, "duration_hours": 2}
+        {
+          "name": "Space Needle",
+          "category": "attraction",
+          "entry_cost": 35,
+          "rating": 4.4,
+          "duration_hours": 2
+        },
+        {
+          "name": "Museum of Pop Culture",
+          "category": "museum",
+          "entry_cost": 30,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "Discovery Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 3
+        },
+        {
+          "name": "Pike Place Market",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 2
+        }
       ]
     },
     {
       "city": "Washington DC",
       "country": "USA",
       "transportation": [
-        {"origin": "New York", "destination": "Washington DC", "mode": "train", "price": 60, "duration_hours": 3},
-        {"origin": "Philadelphia", "destination": "Washington DC", "mode": "bus", "price": 25, "duration_hours": 3}
+        {
+          "origin": "New York",
+          "destination": "Washington DC",
+          "mode": "train",
+          "price": 60,
+          "duration_hours": 3
+        },
+        {
+          "origin": "Philadelphia",
+          "destination": "Washington DC",
+          "mode": "bus",
+          "price": 25,
+          "duration_hours": 3
+        }
       ],
       "hotels": [
-        {"name": "Willard InterContinental", "price_per_night": 380, "rating": 4.7, "type": "luxury"},
-        {"name": "Hilton Washington DC National Mall", "price_per_night": 210, "rating": 4.2, "type": "mid-range"},
-        {"name": "HI Washington DC", "price_per_night": 70, "rating": 3.9, "type": "budget"}
+        {
+          "name": "Willard InterContinental",
+          "price_per_night": 380,
+          "rating": 4.7,
+          "type": "luxury"
+        },
+        {
+          "name": "Hilton Washington DC National Mall",
+          "price_per_night": 210,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "HI Washington DC",
+          "price_per_night": 70,
+          "rating": 3.9,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Pineapple and Pearls", "cuisine": "american", "price_level": 4, "rating": 4.8, "estimated_cost": 180},
-        {"name": "Ben's Chili Bowl", "cuisine": "american", "price_level": 1, "rating": 4.5, "estimated_cost": 15},
-        {"name": "Founding Farmers", "cuisine": "american", "price_level": 2, "rating": 4.3, "estimated_cost": 35}
+        {
+          "name": "Pineapple and Pearls",
+          "cuisine": "american",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 180
+        },
+        {
+          "name": "Ben's Chili Bowl",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 15
+        },
+        {
+          "name": "Founding Farmers",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.3,
+          "estimated_cost": 35
+        }
       ],
       "attractions": [
-        {"name": "National Museum of American History", "category": "museum", "entry_cost": 0, "rating": 4.7, "duration_hours": 4},
-        {"name": "National Gallery of Art", "category": "museum", "entry_cost": 0, "rating": 4.8, "duration_hours": 4},
-        {"name": "Lincoln Memorial", "category": "outdoor", "entry_cost": 0, "rating": 4.8, "duration_hours": 2},
-        {"name": "US Capitol", "category": "attraction", "entry_cost": 0, "rating": 4.6, "duration_hours": 2}
+        {
+          "name": "National Museum of American History",
+          "category": "museum",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 4
+        },
+        {
+          "name": "National Gallery of Art",
+          "category": "museum",
+          "entry_cost": 0,
+          "rating": 4.8,
+          "duration_hours": 4
+        },
+        {
+          "name": "Lincoln Memorial",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.8,
+          "duration_hours": 2
+        },
+        {
+          "name": "US Capitol",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 2
+        }
       ]
     },
     {
       "city": "Austin",
       "country": "USA",
       "transportation": [
-        {"origin": "Dallas", "destination": "Austin", "mode": "bus", "price": 30, "duration_hours": 3},
-        {"origin": "Houston", "destination": "Austin", "mode": "bus", "price": 35, "duration_hours": 4}
+        {
+          "origin": "Dallas",
+          "destination": "Austin",
+          "mode": "bus",
+          "price": 30,
+          "duration_hours": 3
+        },
+        {
+          "origin": "Houston",
+          "destination": "Austin",
+          "mode": "bus",
+          "price": 35,
+          "duration_hours": 4
+        }
       ],
       "hotels": [
-        {"name": "Fairmont Austin", "price_per_night": 320, "rating": 4.5, "type": "luxury"},
-        {"name": "Hotel Saint Cecilia", "price_per_night": 280, "rating": 4.6, "type": "boutique"},
-        {"name": "Austin Motel", "price_per_night": 150, "rating": 4.1, "type": "budget"}
+        {
+          "name": "Fairmont Austin",
+          "price_per_night": 320,
+          "rating": 4.5,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Saint Cecilia",
+          "price_per_night": 280,
+          "rating": 4.6,
+          "type": "boutique"
+        },
+        {
+          "name": "Austin Motel",
+          "price_per_night": 150,
+          "rating": 4.1,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Franklin Barbecue", "cuisine": "american", "price_level": 2, "rating": 4.7, "estimated_cost": 25},
-        {"name": "L'Oca d'Oro", "cuisine": "italian", "price_level": 3, "rating": 4.6, "estimated_cost": 55},
-        {"name": "Veracruz All Natural", "cuisine": "mexican", "price_level": 1, "rating": 4.5, "estimated_cost": 15}
+        {
+          "name": "Franklin Barbecue",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.7,
+          "estimated_cost": 25
+        },
+        {
+          "name": "L'Oca d'Oro",
+          "cuisine": "italian",
+          "price_level": 3,
+          "rating": 4.6,
+          "estimated_cost": 55
+        },
+        {
+          "name": "Veracruz All Natural",
+          "cuisine": "mexican",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 15
+        }
       ],
       "attractions": [
-        {"name": "Blanton Museum of Art", "category": "museum", "entry_cost": 15, "rating": 4.5, "duration_hours": 3},
-        {"name": "Zilker Park", "category": "outdoor", "entry_cost": 0, "rating": 4.6, "duration_hours": 3},
-        {"name": "Barton Springs Pool", "category": "outdoor", "entry_cost": 9, "rating": 4.7, "duration_hours": 2},
-        {"name": "Texas State Capitol", "category": "attraction", "entry_cost": 0, "rating": 4.6, "duration_hours": 2}
+        {
+          "name": "Blanton Museum of Art",
+          "category": "museum",
+          "entry_cost": 15,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "Zilker Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "Barton Springs Pool",
+          "category": "outdoor",
+          "entry_cost": 9,
+          "rating": 4.7,
+          "duration_hours": 2
+        },
+        {
+          "name": "Texas State Capitol",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 2
+        }
       ]
     },
     {
       "city": "Denver",
       "country": "USA",
       "transportation": [
-        {"origin": "Salt Lake City", "destination": "Denver", "mode": "bus", "price": 50, "duration_hours": 8},
-        {"origin": "Chicago", "destination": "Denver", "mode": "flight", "price": 180, "duration_hours": 2.5}
+        {
+          "origin": "Salt Lake City",
+          "destination": "Denver",
+          "mode": "bus",
+          "price": 50,
+          "duration_hours": 8
+        },
+        {
+          "origin": "Chicago",
+          "destination": "Denver",
+          "mode": "flight",
+          "price": 180,
+          "duration_hours": 2.5
+        }
       ],
       "hotels": [
-        {"name": "The Brown Palace", "price_per_night": 280, "rating": 4.6, "type": "luxury"},
-        {"name": "Hotel Teatro", "price_per_night": 240, "rating": 4.5, "type": "boutique"},
-        {"name": "HI Denver Hostel", "price_per_night": 55, "rating": 3.8, "type": "budget"}
+        {
+          "name": "The Brown Palace",
+          "price_per_night": 280,
+          "rating": 4.6,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Teatro",
+          "price_per_night": 240,
+          "rating": 4.5,
+          "type": "boutique"
+        },
+        {
+          "name": "HI Denver Hostel",
+          "price_per_night": 55,
+          "rating": 3.8,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Fruition", "cuisine": "american", "price_level": 3, "rating": 4.6, "estimated_cost": 60},
-        {"name": "Casa Bonita", "cuisine": "mexican", "price_level": 2, "rating": 3.8, "estimated_cost": 25},
-        {"name": "Root Down", "cuisine": "american", "price_level": 2, "rating": 4.4, "estimated_cost": 40}
+        {
+          "name": "Fruition",
+          "cuisine": "american",
+          "price_level": 3,
+          "rating": 4.6,
+          "estimated_cost": 60
+        },
+        {
+          "name": "Casa Bonita",
+          "cuisine": "mexican",
+          "price_level": 2,
+          "rating": 3.8,
+          "estimated_cost": 25
+        },
+        {
+          "name": "Root Down",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 40
+        }
       ],
       "attractions": [
-        {"name": "Denver Art Museum", "category": "museum", "entry_cost": 18, "rating": 4.5, "duration_hours": 3},
-        {"name": "Red Rocks Park", "category": "outdoor", "entry_cost": 10, "rating": 4.8, "duration_hours": 3},
-        {"name": "Rocky Mountain National Park", "category": "outdoor", "entry_cost": 30, "rating": 4.9, "duration_hours": 6},
-        {"name": "16th Street Mall", "category": "attraction", "entry_cost": 0, "rating": 4.1, "duration_hours": 2}
+        {
+          "name": "Denver Art Museum",
+          "category": "museum",
+          "entry_cost": 18,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "Red Rocks Park",
+          "category": "outdoor",
+          "entry_cost": 10,
+          "rating": 4.8,
+          "duration_hours": 3
+        },
+        {
+          "name": "Rocky Mountain National Park",
+          "category": "outdoor",
+          "entry_cost": 30,
+          "rating": 4.9,
+          "duration_hours": 6
+        },
+        {
+          "name": "16th Street Mall",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.1,
+          "duration_hours": 2
+        }
       ]
     },
     {
       "city": "New Orleans",
       "country": "USA",
       "transportation": [
-        {"origin": "Atlanta", "destination": "New Orleans", "mode": "bus", "price": 45, "duration_hours": 9},
-        {"origin": "Houston", "destination": "New Orleans", "mode": "flight", "price": 150, "duration_hours": 1.5}
+        {
+          "origin": "Atlanta",
+          "destination": "New Orleans",
+          "mode": "bus",
+          "price": 45,
+          "duration_hours": 9
+        },
+        {
+          "origin": "Houston",
+          "destination": "New Orleans",
+          "mode": "flight",
+          "price": 150,
+          "duration_hours": 1.5
+        }
       ],
       "hotels": [
-        {"name": "The Roosevelt New Orleans", "price_per_night": 250, "rating": 4.5, "type": "luxury"},
-        {"name": "Hotel Monteleone", "price_per_night": 220, "rating": 4.4, "type": "boutique"},
-        {"name": "HI New Orleans", "price_per_night": 60, "rating": 3.9, "type": "budget"}
+        {
+          "name": "The Roosevelt New Orleans",
+          "price_per_night": 250,
+          "rating": 4.5,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Monteleone",
+          "price_per_night": 220,
+          "rating": 4.4,
+          "type": "boutique"
+        },
+        {
+          "name": "HI New Orleans",
+          "price_per_night": 60,
+          "rating": 3.9,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Commander's Palace", "cuisine": "american", "price_level": 4, "rating": 4.7, "estimated_cost": 90},
-        {"name": "Cafe du Monde", "cuisine": "american", "price_level": 1, "rating": 4.4, "estimated_cost": 10},
-        {"name": "Mother's Restaurant", "cuisine": "american", "price_level": 2, "rating": 4.5, "estimated_cost": 25}
+        {
+          "name": "Commander's Palace",
+          "cuisine": "american",
+          "price_level": 4,
+          "rating": 4.7,
+          "estimated_cost": 90
+        },
+        {
+          "name": "Cafe du Monde",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.4,
+          "estimated_cost": 10
+        },
+        {
+          "name": "Mother's Restaurant",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 25
+        }
       ],
       "attractions": [
-        {"name": "National WWII Museum", "category": "museum", "entry_cost": 30, "rating": 4.9, "duration_hours": 4},
-        {"name": "French Quarter", "category": "outdoor", "entry_cost": 0, "rating": 4.6, "duration_hours": 3},
-        {"name": "Jackson Square", "category": "outdoor", "entry_cost": 0, "rating": 4.5, "duration_hours": 2},
-        {"name": "New Orleans Museum of Art", "category": "museum", "entry_cost": 15, "rating": 4.4, "duration_hours": 3}
+        {
+          "name": "National WWII Museum",
+          "category": "museum",
+          "entry_cost": 30,
+          "rating": 4.9,
+          "duration_hours": 4
+        },
+        {
+          "name": "French Quarter",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "Jackson Square",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 2
+        },
+        {
+          "name": "New Orleans Museum of Art",
+          "category": "museum",
+          "entry_cost": 15,
+          "rating": 4.4,
+          "duration_hours": 3
+        }
       ]
     },
     {
       "city": "Nashville",
       "country": "USA",
       "transportation": [
-        {"origin": "Atlanta", "destination": "Nashville", "mode": "bus", "price": 40, "duration_hours": 5},
-        {"origin": "Chicago", "destination": "Nashville", "mode": "flight", "price": 160, "duration_hours": 2}
+        {
+          "origin": "Atlanta",
+          "destination": "Nashville",
+          "mode": "bus",
+          "price": 40,
+          "duration_hours": 5
+        },
+        {
+          "origin": "Chicago",
+          "destination": "Nashville",
+          "mode": "flight",
+          "price": 160,
+          "duration_hours": 2
+        }
       ],
       "hotels": [
-        {"name": "Hermitage Hotel", "price_per_night": 350, "rating": 4.8, "type": "luxury"},
-        {"name": "Union Station Hotel", "price_per_night": 230, "rating": 4.5, "type": "boutique"},
-        {"name": "Nashville Hostel", "price_per_night": 50, "rating": 4.0, "type": "budget"}
+        {
+          "name": "Hermitage Hotel",
+          "price_per_night": 350,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Union Station Hotel",
+          "price_per_night": 230,
+          "rating": 4.5,
+          "type": "boutique"
+        },
+        {
+          "name": "Nashville Hostel",
+          "price_per_night": 50,
+          "rating": 4.0,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Husk", "cuisine": "american", "price_level": 3, "rating": 4.6, "estimated_cost": 55},
-        {"name": "Prince's Hot Chicken", "cuisine": "american", "price_level": 1, "rating": 4.5, "estimated_cost": 15},
-        {"name": "The 404 Kitchen", "cuisine": "american", "price_level": 3, "rating": 4.4, "estimated_cost": 60}
+        {
+          "name": "Husk",
+          "cuisine": "american",
+          "price_level": 3,
+          "rating": 4.6,
+          "estimated_cost": 55
+        },
+        {
+          "name": "Prince's Hot Chicken",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 15
+        },
+        {
+          "name": "The 404 Kitchen",
+          "cuisine": "american",
+          "price_level": 3,
+          "rating": 4.4,
+          "estimated_cost": 60
+        }
       ],
       "attractions": [
-        {"name": "Country Music Hall of Fame", "category": "museum", "entry_cost": 30, "rating": 4.7, "duration_hours": 3},
-        {"name": "Ryman Auditorium", "category": "attraction", "entry_cost": 35, "rating": 4.7, "duration_hours": 2},
-        {"name": "Centennial Park", "category": "outdoor", "entry_cost": 0, "rating": 4.5, "duration_hours": 3},
-        {"name": "Belle Meade Plantation", "category": "museum", "entry_cost": 25, "rating": 4.3, "duration_hours": 3}
+        {
+          "name": "Country Music Hall of Fame",
+          "category": "museum",
+          "entry_cost": 30,
+          "rating": 4.7,
+          "duration_hours": 3
+        },
+        {
+          "name": "Ryman Auditorium",
+          "category": "attraction",
+          "entry_cost": 35,
+          "rating": 4.7,
+          "duration_hours": 2
+        },
+        {
+          "name": "Centennial Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "Belle Meade Plantation",
+          "category": "museum",
+          "entry_cost": 25,
+          "rating": 4.3,
+          "duration_hours": 3
+        }
       ]
     },
     {
       "city": "Portland",
       "country": "USA",
       "transportation": [
-        {"origin": "Seattle", "destination": "Portland", "mode": "train", "price": 35, "duration_hours": 3.5},
-        {"origin": "San Francisco", "destination": "Portland", "mode": "bus", "price": 45, "duration_hours": 10}
+        {
+          "origin": "Seattle",
+          "destination": "Portland",
+          "mode": "train",
+          "price": 35,
+          "duration_hours": 3.5
+        },
+        {
+          "origin": "San Francisco",
+          "destination": "Portland",
+          "mode": "bus",
+          "price": 45,
+          "duration_hours": 10
+        }
       ],
       "hotels": [
-        {"name": "The Nines", "price_per_night": 280, "rating": 4.6, "type": "luxury"},
-        {"name": "Hotel Eastlund", "price_per_night": 170, "rating": 4.2, "type": "mid-range"},
-        {"name": "HI Portland Hostel", "price_per_night": 45, "rating": 3.9, "type": "budget"}
+        {
+          "name": "The Nines",
+          "price_per_night": 280,
+          "rating": 4.6,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Eastlund",
+          "price_per_night": 170,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "HI Portland Hostel",
+          "price_per_night": 45,
+          "rating": 3.9,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Le Pigeon", "cuisine": "french", "price_level": 4, "rating": 4.6, "estimated_cost": 85},
-        {"name": "Voodoo Doughnut", "cuisine": "american", "price_level": 1, "rating": 4.1, "estimated_cost": 8},
-        {"name": "Screen Door", "cuisine": "american", "price_level": 2, "rating": 4.4, "estimated_cost": 30}
+        {
+          "name": "Le Pigeon",
+          "cuisine": "french",
+          "price_level": 4,
+          "rating": 4.6,
+          "estimated_cost": 85
+        },
+        {
+          "name": "Voodoo Doughnut",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.1,
+          "estimated_cost": 8
+        },
+        {
+          "name": "Screen Door",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 30
+        }
       ],
       "attractions": [
-        {"name": "Portland Art Museum", "category": "museum", "entry_cost": 20, "rating": 4.4, "duration_hours": 3},
-        {"name": "Washington Park", "category": "outdoor", "entry_cost": 0, "rating": 4.6, "duration_hours": 3},
-        {"name": "Powell's City of Books", "category": "attraction", "entry_cost": 0, "rating": 4.7, "duration_hours": 2},
-        {"name": "International Rose Test Garden", "category": "outdoor", "entry_cost": 0, "rating": 4.5, "duration_hours": 2}
+        {
+          "name": "Portland Art Museum",
+          "category": "museum",
+          "entry_cost": 20,
+          "rating": 4.4,
+          "duration_hours": 3
+        },
+        {
+          "name": "Washington Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "Powell's City of Books",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 2
+        },
+        {
+          "name": "International Rose Test Garden",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 2
+        }
       ]
     },
     {
       "city": "San Diego",
       "country": "USA",
       "transportation": [
-        {"origin": "Los Angeles", "destination": "San Diego", "mode": "bus", "price": 30, "duration_hours": 3},
-        {"origin": "Phoenix", "destination": "San Diego", "mode": "flight", "price": 130, "duration_hours": 1.5}
+        {
+          "origin": "Los Angeles",
+          "destination": "San Diego",
+          "mode": "bus",
+          "price": 30,
+          "duration_hours": 3
+        },
+        {
+          "origin": "Phoenix",
+          "destination": "San Diego",
+          "mode": "flight",
+          "price": 130,
+          "duration_hours": 1.5
+        }
       ],
       "hotels": [
-        {"name": "Hotel del Coronado", "price_per_night": 380, "rating": 4.7, "type": "luxury"},
-        {"name": "Manchester Grand Hyatt", "price_per_night": 240, "rating": 4.3, "type": "mid-range"},
-        {"name": "USA Hostels San Diego", "price_per_night": 55, "rating": 3.8, "type": "budget"}
+        {
+          "name": "Hotel del Coronado",
+          "price_per_night": 380,
+          "rating": 4.7,
+          "type": "luxury"
+        },
+        {
+          "name": "Manchester Grand Hyatt",
+          "price_per_night": 240,
+          "rating": 4.3,
+          "type": "mid-range"
+        },
+        {
+          "name": "USA Hostels San Diego",
+          "price_per_night": 55,
+          "rating": 3.8,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Addison", "cuisine": "french", "price_level": 4, "rating": 4.9, "estimated_cost": 200},
-        {"name": "Lucha Libre Taco Shop", "cuisine": "mexican", "price_level": 1, "rating": 4.5, "estimated_cost": 15},
-        {"name": "Point Loma Seafoods", "cuisine": "seafood", "price_level": 2, "rating": 4.4, "estimated_cost": 35}
+        {
+          "name": "Addison",
+          "cuisine": "french",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 200
+        },
+        {
+          "name": "Lucha Libre Taco Shop",
+          "cuisine": "mexican",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 15
+        },
+        {
+          "name": "Point Loma Seafoods",
+          "cuisine": "seafood",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 35
+        }
       ],
       "attractions": [
-        {"name": "San Diego Museum of Art", "category": "museum", "entry_cost": 20, "rating": 4.5, "duration_hours": 3},
-        {"name": "Balboa Park", "category": "outdoor", "entry_cost": 0, "rating": 4.7, "duration_hours": 4},
-        {"name": "USS Midway Museum", "category": "museum", "entry_cost": 26, "rating": 4.7, "duration_hours": 3},
-        {"name": "La Jolla Cove", "category": "outdoor", "entry_cost": 0, "rating": 4.8, "duration_hours": 3}
+        {
+          "name": "San Diego Museum of Art",
+          "category": "museum",
+          "entry_cost": 20,
+          "rating": 4.5,
+          "duration_hours": 3
+        },
+        {
+          "name": "Balboa Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 4
+        },
+        {
+          "name": "USS Midway Museum",
+          "category": "museum",
+          "entry_cost": 26,
+          "rating": 4.7,
+          "duration_hours": 3
+        },
+        {
+          "name": "La Jolla Cove",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.8,
+          "duration_hours": 3
+        }
       ]
     },
     {
       "city": "Philadelphia",
       "country": "USA",
       "transportation": [
-        {"origin": "New York", "destination": "Philadelphia", "mode": "train", "price": 35, "duration_hours": 1.5},
-        {"origin": "Washington DC", "destination": "Philadelphia", "mode": "bus", "price": 25, "duration_hours": 3}
+        {
+          "origin": "New York",
+          "destination": "Philadelphia",
+          "mode": "train",
+          "price": 35,
+          "duration_hours": 1.5
+        },
+        {
+          "origin": "Washington DC",
+          "destination": "Philadelphia",
+          "mode": "bus",
+          "price": 25,
+          "duration_hours": 3
+        }
       ],
       "hotels": [
-        {"name": "The Rittenhouse", "price_per_night": 320, "rating": 4.6, "type": "luxury"},
-        {"name": "Hyatt at the Bellevue", "price_per_night": 200, "rating": 4.3, "type": "mid-range"},
-        {"name": "Philadelphia Hostel", "price_per_night": 60, "rating": 3.9, "type": "budget"}
+        {
+          "name": "The Rittenhouse",
+          "price_per_night": 320,
+          "rating": 4.6,
+          "type": "luxury"
+        },
+        {
+          "name": "Hyatt at the Bellevue",
+          "price_per_night": 200,
+          "rating": 4.3,
+          "type": "mid-range"
+        },
+        {
+          "name": "Philadelphia Hostel",
+          "price_per_night": 60,
+          "rating": 3.9,
+          "type": "budget"
+        }
       ],
       "restaurants": [
-        {"name": "Zahav", "cuisine": "mediterranean", "price_level": 4, "rating": 4.8, "estimated_cost": 90},
-        {"name": "Reading Terminal Market", "cuisine": "american", "price_level": 2, "rating": 4.5, "estimated_cost": 20},
-        {"name": "Pat's King of Steaks", "cuisine": "american", "price_level": 1, "rating": 4.1, "estimated_cost": 12}
+        {
+          "name": "Zahav",
+          "cuisine": "mediterranean",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 90
+        },
+        {
+          "name": "Reading Terminal Market",
+          "cuisine": "american",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 20
+        },
+        {
+          "name": "Pat's King of Steaks",
+          "cuisine": "american",
+          "price_level": 1,
+          "rating": 4.1,
+          "estimated_cost": 12
+        }
       ],
       "attractions": [
-        {"name": "Philadelphia Museum of Art", "category": "museum", "entry_cost": 25, "rating": 4.6, "duration_hours": 4},
-        {"name": "Independence Hall", "category": "museum", "entry_cost": 0, "rating": 4.7, "duration_hours": 2},
-        {"name": "Reading Terminal Market", "category": "attraction", "entry_cost": 0, "rating": 4.5, "duration_hours": 2},
-        {"name": "Fairmount Park", "category": "outdoor", "entry_cost": 0, "rating": 4.4, "duration_hours": 3}
+        {
+          "name": "Philadelphia Museum of Art",
+          "category": "museum",
+          "entry_cost": 25,
+          "rating": 4.6,
+          "duration_hours": 4
+        },
+        {
+          "name": "Independence Hall",
+          "category": "museum",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 2
+        },
+        {
+          "name": "Reading Terminal Market",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 2
+        },
+        {
+          "name": "Fairmount Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.4,
+          "duration_hours": 3
+        }
+      ]
+    },
+    {
+      "city": "London",
+      "country": "United Kingdom",
+      "transportation": [
+        {
+          "origin": "New York",
+          "destination": "London",
+          "mode": "flight",
+          "price": 450,
+          "duration_hours": 7
+        },
+        {
+          "origin": "Paris",
+          "destination": "London",
+          "mode": "train",
+          "price": 80,
+          "duration_hours": 2.5
+        },
+        {
+          "origin": "Dublin",
+          "destination": "London",
+          "mode": "flight",
+          "price": 60,
+          "duration_hours": 1.5
+        }
+      ],
+      "hotels": [
+        {
+          "name": "The Ritz London",
+          "price_per_night": 550,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "The Savoy",
+          "price_per_night": 420,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "CitizenM London",
+          "price_per_night": 150,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "Generator London",
+          "price_per_night": 45,
+          "rating": 3.9,
+          "type": "budget"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Gordon Ramsay",
+          "cuisine": "british",
+          "price_level": 4,
+          "rating": 4.7,
+          "estimated_cost": 120
+        },
+        {
+          "name": "Dishoom",
+          "cuisine": "indian",
+          "price_level": 2,
+          "rating": 4.6,
+          "estimated_cost": 30
+        },
+        {
+          "name": "Borough Market",
+          "cuisine": "british",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 25
+        },
+        {
+          "name": "Duck & Waffle",
+          "cuisine": "british",
+          "price_level": 3,
+          "rating": 4.4,
+          "estimated_cost": 55
+        }
+      ],
+      "attractions": [
+        {
+          "name": "British Museum",
+          "category": "museum",
+          "entry_cost": 0,
+          "rating": 4.8,
+          "duration_hours": 4
+        },
+        {
+          "name": "Tower of London",
+          "category": "museum",
+          "entry_cost": 30,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "Buckingham Palace",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 2
+        },
+        {
+          "name": "London Eye",
+          "category": "attraction",
+          "entry_cost": 35,
+          "rating": 4.3,
+          "duration_hours": 1.5
+        }
+      ]
+    },
+    {
+      "city": "Paris",
+      "country": "France",
+      "transportation": [
+        {
+          "origin": "New York",
+          "destination": "Paris",
+          "mode": "flight",
+          "price": 480,
+          "duration_hours": 8
+        },
+        {
+          "origin": "London",
+          "destination": "Paris",
+          "mode": "train",
+          "price": 90,
+          "duration_hours": 2.5
+        },
+        {
+          "origin": "Brussels",
+          "destination": "Paris",
+          "mode": "train",
+          "price": 50,
+          "duration_hours": 1.5
+        }
+      ],
+      "hotels": [
+        {
+          "name": "The Ritz Paris",
+          "price_per_night": 600,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "Four Seasons George V",
+          "price_per_night": 580,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Le Meurice",
+          "price_per_night": 450,
+          "rating": 4.7,
+          "type": "luxury"
+        },
+        {
+          "name": "Generator Paris",
+          "price_per_night": 50,
+          "rating": 4.0,
+          "type": "budget"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Le Jules Verne",
+          "cuisine": "french",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 200
+        },
+        {
+          "name": "Septime",
+          "cuisine": "french",
+          "price_level": 3,
+          "rating": 4.7,
+          "estimated_cost": 85
+        },
+        {
+          "name": "Breizh Cafe",
+          "cuisine": "french",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 25
+        },
+        {
+          "name": "Caf\u00e9 de Flore",
+          "cuisine": "french",
+          "price_level": 2,
+          "rating": 4.3,
+          "estimated_cost": 30
+        }
+      ],
+      "attractions": [
+        {
+          "name": "Louvre Museum",
+          "category": "museum",
+          "entry_cost": 22,
+          "rating": 4.8,
+          "duration_hours": 4
+        },
+        {
+          "name": "Eiffel Tower",
+          "category": "attraction",
+          "entry_cost": 25,
+          "rating": 4.7,
+          "duration_hours": 2
+        },
+        {
+          "name": "Notre-Dame Cathedral",
+          "category": "museum",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 2
+        },
+        {
+          "name": "Montmartre",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 3
+        }
+      ]
+    },
+    {
+      "city": "Tokyo",
+      "country": "Japan",
+      "transportation": [
+        {
+          "origin": "New York",
+          "destination": "Tokyo",
+          "mode": "flight",
+          "price": 950,
+          "duration_hours": 14
+        },
+        {
+          "origin": "Osaka",
+          "destination": "Tokyo",
+          "mode": "train",
+          "price": 140,
+          "duration_hours": 2.5
+        },
+        {
+          "origin": "Seoul",
+          "destination": "Tokyo",
+          "mode": "flight",
+          "price": 200,
+          "duration_hours": 2
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Park Hyatt Tokyo",
+          "price_per_night": 450,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "The Peninsula Tokyo",
+          "price_per_night": 420,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Gracery Shinjuku",
+          "price_per_night": 180,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "K's House Tokyo",
+          "price_per_night": 35,
+          "rating": 4.1,
+          "type": "budget"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Sukiyabashi Jiro",
+          "cuisine": "japanese",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 400
+        },
+        {
+          "name": "Ichiran Ramen",
+          "cuisine": "japanese",
+          "price_level": 1,
+          "rating": 4.4,
+          "estimated_cost": 15
+        },
+        {
+          "name": "Gonpachi",
+          "cuisine": "japanese",
+          "price_level": 2,
+          "rating": 4.3,
+          "estimated_cost": 40
+        },
+        {
+          "name": "Omoide Yokocho",
+          "cuisine": "japanese",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 30
+        }
+      ],
+      "attractions": [
+        {
+          "name": "Tokyo National Museum",
+          "category": "museum",
+          "entry_cost": 10,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "Senso-ji Temple",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 2
+        },
+        {
+          "name": "Tokyo Skytree",
+          "category": "attraction",
+          "entry_cost": 25,
+          "rating": 4.5,
+          "duration_hours": 2
+        },
+        {
+          "name": "Ueno Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.4,
+          "duration_hours": 3
+        }
+      ]
+    },
+    {
+      "city": "Sydney",
+      "country": "Australia",
+      "transportation": [
+        {
+          "origin": "Auckland",
+          "destination": "Sydney",
+          "mode": "flight",
+          "price": 300,
+          "duration_hours": 3
+        },
+        {
+          "origin": "Melbourne",
+          "destination": "Sydney",
+          "mode": "flight",
+          "price": 150,
+          "duration_hours": 1.5
+        },
+        {
+          "origin": "Brisbane",
+          "destination": "Sydney",
+          "mode": "bus",
+          "price": 60,
+          "duration_hours": 12
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Park Hyatt Sydney",
+          "price_per_night": 480,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "Shangri-La Sydney",
+          "price_per_night": 320,
+          "rating": 4.7,
+          "type": "luxury"
+        },
+        {
+          "name": "Ibis Sydney",
+          "price_per_night": 140,
+          "rating": 4.1,
+          "type": "mid-range"
+        },
+        {
+          "name": "Sydney Harbour YHA",
+          "price_per_night": 55,
+          "rating": 4.0,
+          "type": "budget"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Quay",
+          "cuisine": "australian",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 180
+        },
+        {
+          "name": "Tetsuya's",
+          "cuisine": "australian",
+          "price_level": 4,
+          "rating": 4.7,
+          "estimated_cost": 200
+        },
+        {
+          "name": "Bills",
+          "cuisine": "australian",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 30
+        },
+        {
+          "name": "Pancakes on the Rocks",
+          "cuisine": "australian",
+          "price_level": 1,
+          "rating": 4.1,
+          "estimated_cost": 20
+        }
+      ],
+      "attractions": [
+        {
+          "name": "Sydney Opera House",
+          "category": "attraction",
+          "entry_cost": 40,
+          "rating": 4.8,
+          "duration_hours": 2
+        },
+        {
+          "name": "Taronga Zoo",
+          "category": "attraction",
+          "entry_cost": 45,
+          "rating": 4.6,
+          "duration_hours": 4
+        },
+        {
+          "name": "Art Gallery of NSW",
+          "category": "museum",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "Bondi Beach",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.7,
+          "duration_hours": 3
+        }
+      ]
+    },
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "transportation": [
+        {
+          "origin": "New York",
+          "destination": "Toronto",
+          "mode": "flight",
+          "price": 250,
+          "duration_hours": 1.5
+        },
+        {
+          "origin": "Chicago",
+          "destination": "Toronto",
+          "mode": "flight",
+          "price": 180,
+          "duration_hours": 1.5
+        },
+        {
+          "origin": "Montreal",
+          "destination": "Toronto",
+          "mode": "bus",
+          "price": 60,
+          "duration_hours": 6
+        }
+      ],
+      "hotels": [
+        {
+          "name": "The Ritz-Carlton Toronto",
+          "price_per_night": 350,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Fairmont Royal York",
+          "price_per_night": 280,
+          "rating": 4.6,
+          "type": "luxury"
+        },
+        {
+          "name": "Delta Hotels Toronto",
+          "price_per_night": 180,
+          "rating": 4.2,
+          "type": "mid-range"
+        },
+        {
+          "name": "HI Toronto",
+          "price_per_night": 50,
+          "rating": 3.9,
+          "type": "budget"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Alo",
+          "cuisine": "french",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 150
+        },
+        {
+          "name": "Canoe",
+          "cuisine": "canadian",
+          "price_level": 3,
+          "rating": 4.5,
+          "estimated_cost": 85
+        },
+        {
+          "name": "St. Lawrence Market",
+          "cuisine": "canadian",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 25
+        },
+        {
+          "name": "Poutini's",
+          "cuisine": "canadian",
+          "price_level": 1,
+          "rating": 4.3,
+          "estimated_cost": 15
+        }
+      ],
+      "attractions": [
+        {
+          "name": "CN Tower",
+          "category": "attraction",
+          "entry_cost": 40,
+          "rating": 4.6,
+          "duration_hours": 2
+        },
+        {
+          "name": "Royal Ontario Museum",
+          "category": "museum",
+          "entry_cost": 23,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "Ripley's Aquarium",
+          "category": "attraction",
+          "entry_cost": 40,
+          "rating": 4.5,
+          "duration_hours": 2
+        },
+        {
+          "name": "High Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 3
+        }
+      ]
+    },
+    {
+      "city": "Rome",
+      "country": "Italy",
+      "transportation": [
+        {
+          "origin": "London",
+          "destination": "Rome",
+          "mode": "flight",
+          "price": 150,
+          "duration_hours": 2.5
+        },
+        {
+          "origin": "Paris",
+          "destination": "Rome",
+          "mode": "flight",
+          "price": 160,
+          "duration_hours": 2
+        },
+        {
+          "origin": "Florence",
+          "destination": "Rome",
+          "mode": "train",
+          "price": 50,
+          "duration_hours": 1.5
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Hotel de Russie",
+          "price_per_night": 450,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Hassler Roma",
+          "price_per_night": 520,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "Hotel Artemide",
+          "price_per_night": 220,
+          "rating": 4.4,
+          "type": "mid-range"
+        },
+        {
+          "name": "Beehive Hostel",
+          "price_per_night": 40,
+          "rating": 4.0,
+          "type": "budget"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "La Pergola",
+          "cuisine": "italian",
+          "price_level": 4,
+          "rating": 4.9,
+          "estimated_cost": 250
+        },
+        {
+          "name": "Da Enzo al 29",
+          "cuisine": "italian",
+          "price_level": 2,
+          "rating": 4.6,
+          "estimated_cost": 35
+        },
+        {
+          "name": "Roscioli",
+          "cuisine": "italian",
+          "price_level": 2,
+          "rating": 4.5,
+          "estimated_cost": 40
+        },
+        {
+          "name": "Trattoria Monti",
+          "cuisine": "italian",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 35
+        }
+      ],
+      "attractions": [
+        {
+          "name": "Vatican Museums",
+          "category": "museum",
+          "entry_cost": 20,
+          "rating": 4.8,
+          "duration_hours": 3
+        },
+        {
+          "name": "Colosseum",
+          "category": "museum",
+          "entry_cost": 18,
+          "rating": 4.7,
+          "duration_hours": 2
+        },
+        {
+          "name": "Trevi Fountain",
+          "category": "attraction",
+          "entry_cost": 0,
+          "rating": 4.6,
+          "duration_hours": 1
+        },
+        {
+          "name": "Borghese Gallery",
+          "category": "museum",
+          "entry_cost": 20,
+          "rating": 4.7,
+          "duration_hours": 2
+        }
+      ]
+    },
+    {
+      "city": "Barcelona",
+      "country": "Spain",
+      "transportation": [
+        {
+          "origin": "Paris",
+          "destination": "Barcelona",
+          "mode": "train",
+          "price": 100,
+          "duration_hours": 6.5
+        },
+        {
+          "origin": "Madrid",
+          "destination": "Barcelona",
+          "mode": "train",
+          "price": 60,
+          "duration_hours": 3
+        },
+        {
+          "origin": "London",
+          "destination": "Barcelona",
+          "mode": "flight",
+          "price": 120,
+          "duration_hours": 2
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Hotel Arts Barcelona",
+          "price_per_night": 380,
+          "rating": 4.7,
+          "type": "luxury"
+        },
+        {
+          "name": "W Barcelona",
+          "price_per_night": 320,
+          "rating": 4.5,
+          "type": "luxury"
+        },
+        {
+          "name": "Serras Hotel",
+          "price_per_night": 280,
+          "rating": 4.6,
+          "type": "boutique"
+        },
+        {
+          "name": "Generator Barcelona",
+          "price_per_night": 40,
+          "rating": 4.0,
+          "type": "budget"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Tickets",
+          "cuisine": "spanish",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 120
+        },
+        {
+          "name": "Can Culleretes",
+          "cuisine": "spanish",
+          "price_level": 2,
+          "rating": 4.4,
+          "estimated_cost": 30
+        },
+        {
+          "name": "Quimet & Quimet",
+          "cuisine": "spanish",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 20
+        },
+        {
+          "name": "El Xampanyet",
+          "cuisine": "spanish",
+          "price_level": 1,
+          "rating": 4.4,
+          "estimated_cost": 25
+        }
+      ],
+      "attractions": [
+        {
+          "name": "Sagrada Familia",
+          "category": "attraction",
+          "entry_cost": 26,
+          "rating": 4.8,
+          "duration_hours": 2
+        },
+        {
+          "name": "Picasso Museum",
+          "category": "museum",
+          "entry_cost": 15,
+          "rating": 4.6,
+          "duration_hours": 2
+        },
+        {
+          "name": "Park Guell",
+          "category": "outdoor",
+          "entry_cost": 10,
+          "rating": 4.6,
+          "duration_hours": 3
+        },
+        {
+          "name": "Gothic Quarter",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 3
+        }
+      ]
+    },
+    {
+      "city": "Bangkok",
+      "country": "Thailand",
+      "transportation": [
+        {
+          "origin": "Singapore",
+          "destination": "Bangkok",
+          "mode": "flight",
+          "price": 120,
+          "duration_hours": 2
+        },
+        {
+          "origin": "Tokyo",
+          "destination": "Bangkok",
+          "mode": "flight",
+          "price": 300,
+          "duration_hours": 6
+        },
+        {
+          "origin": "Chiang Mai",
+          "destination": "Bangkok",
+          "mode": "bus",
+          "price": 25,
+          "duration_hours": 10
+        }
+      ],
+      "hotels": [
+        {
+          "name": "Mandarin Oriental",
+          "price_per_night": 400,
+          "rating": 4.9,
+          "type": "luxury"
+        },
+        {
+          "name": "Siam Kempinski",
+          "price_per_night": 350,
+          "rating": 4.8,
+          "type": "luxury"
+        },
+        {
+          "name": "Ibis Bangkok",
+          "price_per_night": 70,
+          "rating": 4.1,
+          "type": "mid-range"
+        },
+        {
+          "name": "Lub d Bangkok",
+          "price_per_night": 25,
+          "rating": 4.2,
+          "type": "budget"
+        }
+      ],
+      "restaurants": [
+        {
+          "name": "Le Du",
+          "cuisine": "thai",
+          "price_level": 4,
+          "rating": 4.8,
+          "estimated_cost": 100
+        },
+        {
+          "name": "Bo.lan",
+          "cuisine": "thai",
+          "price_level": 3,
+          "rating": 4.7,
+          "estimated_cost": 70
+        },
+        {
+          "name": "Thip Samai",
+          "cuisine": "thai",
+          "price_level": 1,
+          "rating": 4.5,
+          "estimated_cost": 10
+        },
+        {
+          "name": "Somtum Der",
+          "cuisine": "thai",
+          "price_level": 2,
+          "rating": 4.6,
+          "estimated_cost": 25
+        }
+      ],
+      "attractions": [
+        {
+          "name": "Grand Palace",
+          "category": "attraction",
+          "entry_cost": 15,
+          "rating": 4.7,
+          "duration_hours": 3
+        },
+        {
+          "name": "Wat Arun",
+          "category": "attraction",
+          "entry_cost": 10,
+          "rating": 4.6,
+          "duration_hours": 2
+        },
+        {
+          "name": "Bangkok National Museum",
+          "category": "museum",
+          "entry_cost": 4,
+          "rating": 4.4,
+          "duration_hours": 3
+        },
+        {
+          "name": "Lumpini Park",
+          "category": "outdoor",
+          "entry_cost": 0,
+          "rating": 4.5,
+          "duration_hours": 3
+        }
       ]
     }
   ]

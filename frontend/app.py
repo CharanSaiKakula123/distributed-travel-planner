@@ -97,8 +97,8 @@ def main():
                     )
                 st.session_state.trip_id = result["trip_id"]
                 st.session_state.submitted = True
-                st.success(f"Trip submitted! Trip ID: {result['trip_id']}")
-                st.info("Workers are processing your request. Click '🔄 Refresh Status' below to check progress — the page will update when workers complete all tasks.")
+                st.success("Trip submitted! Workers are processing your request.")
+                st.info("Click '🔄 Refresh Status' below to check progress — the page will update when workers complete all tasks.")
             except Exception as e:
                 st.error(f"Failed to submit trip: {str(e)}")
 

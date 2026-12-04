@@ -6,7 +6,7 @@ CSCI 5253: Datacenter Scale Computing — Course Project
 
 A distributed backend service that generates travel itineraries based on user input (destination, origin, duration, travelers, budget, preferences). The system uses a message queue to distribute independent tasks (transportation, hotel, restaurant, attraction) to separate workers, demonstrating core distributed computing concepts.
 
-**This is an academic project using curated static data.** All prices and recommendations are sample demonstration data, not real-world offers.
+All prices and recommendations are sample demonstration data.
 
 ## Architecture
 

@@ -15,7 +15,12 @@ import os
 API_BASE = os.getenv("API_BASE_URL", "http://localhost:8000")
 
 
-def submit_trip(destination, origin, num_days, num_travelers, budget, preferences):
+def to_float(val, default=0.0):
+    """Safely convert a value to float, handling strings and None."""
+    try:
+        return float(val)
+    except (TypeError, ValueError):
+        return default
     """Submit a trip request to the FastAPI backend."""
     payload = {
         "destination": destination,
@@ -137,42 +142,42 @@ def main():
                 if itinerary:
                     st.markdown("---")
                     st.subheader("📅 Day-by-Day Itinerary")
-                    st.metric("Estimated Total Cost", f"${itinerary.get('estimated_total_cost', 0):,.2f}")
+                    st.metric("Estimated Total Cost", f"${to_float(itinerary.get('estimated_total_cost', 0)):,.2f}")
 
                     cost_breakdown = itinerary.get("cost_breakdown", {})
                     if cost_breakdown:
                         st.markdown("**Cost Breakdown:**")
                         cb_col1, cb_col2, cb_col3, cb_col4 = st.columns(4)
                         with cb_col1:
-                            st.metric("Transportation", f"${cost_breakdown.get('transportation', 0):,.2f}")
+                            st.metric("Transportation", f"${to_float(cost_breakdown.get('transportation', 0)):,.2f}")
                         with cb_col2:
-                            st.metric("Lodging", f"${cost_breakdown.get('lodging', 0):,.2f}")
+                            st.metric("Lodging", f"${to_float(cost_breakdown.get('lodging', 0)):,.2f}")
                         with cb_col3:
-                            st.metric("Food", f"${cost_breakdown.get('food', 0):,.2f}")
+                            st.metric("Food", f"${to_float(cost_breakdown.get('food', 0)):,.2f}")
                         with cb_col4:
-                            st.metric("Attractions", f"${cost_breakdown.get('attractions', 0):,.2f}")
+                            st.metric("Attractions", f"${to_float(cost_breakdown.get('attractions', 0)):,.2f}")
 
                     for day in itinerary.get("day_by_day", []):
                         with st.expander(f"Day {day.get('day')}"):
-                            st.write(f"**Daily Total:** ${day.get('daily_total', 0):,.2f}")
+                            st.write(f"**Daily Total:** ${to_float(day.get('daily_total', 0)):,.2f}")
 
                             if day.get("transportation"):
                                 t = day["transportation"]
-                                st.write(f"**Transportation:** {t.get('mode')} from {t.get('from')} to {t.get('to')} — ${t.get('total_price', 0):,.2f}")
+                                st.write(f"**Transportation:** {t.get('mode')} from {t.get('from')} to {t.get('to')} — ${to_float(t.get('total_price', 0)):,.2f}")
 
                             if day.get("hotel"):
                                 h = day["hotel"]
-                                st.write(f"**Hotel:** {h.get('name')} — {h.get('type')} — ${h.get('total_price', 0):,.2f} total — Rating: {h.get('rating')}")
+                                st.write(f"**Hotel:** {h.get('name')} — {h.get('type')} — ${to_float(h.get('total_price', 0)):,.2f} total — Rating: {h.get('rating')}")
 
                             if day.get("restaurants"):
                                 st.write("**Restaurants:**")
                                 for r in day["restaurants"]:
-                                    st.write(f"  - {r.get('name')} ({r.get('cuisine')}) — ${r.get('total_price', 0):,.2f} — Rating: {r.get('rating')}")
+                                    st.write(f"  - {r.get('name')} ({r.get('cuisine')}) — ${to_float(r.get('total_price', 0)):,.2f} — Rating: {r.get('rating')}")
 
                             if day.get("attractions"):
                                 st.write("**Attractions:**")
                                 for a in day["attractions"]:
-                                    st.write(f"  - {a.get('name')} ({a.get('category')}) — ${a.get('total_price', 0):,.2f} — Rating: {a.get('rating')} — {a.get('duration_hours')} hrs")
+                                    st.write(f"  - {a.get('name')} ({a.get('category')}) — ${to_float(a.get('total_price', 0)):,.2f} — Rating: {a.get('rating')} — {a.get('duration_hours')} hrs")
             elif status == "failed":
                 st.error("Trip planning failed. Check task results above for details.")
 

@@ -21,6 +21,9 @@ def to_float(val, default=0.0):
         return float(val)
     except (TypeError, ValueError):
         return default
+
+
+def submit_trip(destination, origin, num_days, num_travelers, budget, preferences):
     """Submit a trip request to the FastAPI backend."""
     payload = {
         "destination": destination,

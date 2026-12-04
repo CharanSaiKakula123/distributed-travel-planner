@@ -3,15 +3,13 @@ Streamlit frontend for the Distributed Travel Planner.
 
 Provides a simple UI for:
 - Submitting trip requests
-- Polling for processing status
+- Polling for processing status (via Refresh button)
 - Viewing the completed itinerary and estimated costs
 """
 
 import streamlit as st
 import requests
-import time
 import os
-import json
 
 # API base URL
 API_BASE = os.getenv("API_BASE_URL", "http://localhost:8000")
@@ -45,7 +43,7 @@ def main():
     st.markdown(
         "Plan your trip with our distributed backend. "
         "Each category (transportation, hotel, restaurant, attraction) "
-        "is processed by an independent worker."
+        "is processed by an independent worker via RabbitMQ message queue."
     )
 
     # Initialize session state
@@ -53,8 +51,6 @@ def main():
         st.session_state.trip_id = None
     if "submitted" not in st.session_state:
         st.session_state.submitted = False
-    if "completed" not in st.session_state:
-        st.session_state.completed = False
 
     # Trip input form
     st.header("Plan Your Trip")
@@ -93,79 +89,54 @@ def main():
                     )
                 st.session_state.trip_id = result["trip_id"]
                 st.session_state.submitted = True
-                st.session_state.completed = False
                 st.success(f"Trip submitted! Trip ID: {result['trip_id']}")
+                st.info("Workers are processing your request. Click 'Refresh Status' below to check progress.")
             except Exception as e:
                 st.error(f"Failed to submit trip: {str(e)}")
 
-    # Status polling and results
+    # Status checking and results
     if st.session_state.submitted and st.session_state.trip_id:
         trip_id = st.session_state.trip_id
-        st.info(f"Trip ID: {trip_id}")
+        st.info(f"**Trip ID:** {trip_id}")
 
-        if not st.session_state.completed:
-            status_placeholder = st.empty()
-            progress_bar = st.progress(0)
+        col_btn, col_space = st.columns([1, 4])
+        with col_btn:
+            if st.button("🔄 Refresh Status"):
+                st.session_state["_force_refresh"] = True
 
-            # Poll for status
-            for i in range(60):  # Poll up to ~3 minutes
-                try:
-                    trip = get_trip_status(trip_id)
-                    status = trip["status"]
-                    status_placeholder.text(f"Status: {status}")
+        try:
+            trip = get_trip_status(trip_id)
+            status = trip["status"]
 
-                    if status == "completed":
-                        st.session_state.completed = True
-                        progress_bar.progress(100)
-                        st.success("Trip planning complete!")
-                        st.experimental_rerun()
-                    elif status == "failed":
-                        st.error("Trip planning failed.")
-                        st.session_state.completed = True
-                        st.experimental_rerun()
+            # Status indicator
+            if status == "completed":
+                st.success("✅ Trip planning complete!")
+            elif status == "failed":
+                st.error("❌ Trip planning failed.")
+            else:
+                st.warning(f"⏳ Status: {status} — workers are processing your tasks")
+
+            # Task results
+            st.subheader("Task Results")
+            task_results = trip.get("task_results") or {}
+            for task_type in ["transportation", "hotel", "restaurant", "attraction"]:
+                result = task_results.get(task_type, {})
+                task_status = result.get("status", "unknown")
+                with st.expander(f"{task_type.title()} — {task_status}"):
+                    result_data = result.get("result_data")
+                    if result_data:
+                        st.json(result_data)
+                    elif task_status == "failed":
+                        st.text("Task failed")
                     else:
-                        progress_bar.progress(min((i + 1) / 60, 0.9))
-                        time.sleep(3)
-                except Exception as e:
-                    status_placeholder.text(f"Error checking status: {str(e)}")
-                    time.sleep(3)
+                        st.text("Pending...")
 
-        # Display results
-        if st.session_state.completed:
-            try:
-                trip = get_trip_status(trip_id)
-                st.header("Your Trip Itinerary")
-
-                col1, col2, col3, col4 = st.columns(4)
-                with col1:
-                    st.metric("Destination", trip["destination"])
-                with col2:
-                    st.metric("Days", trip["num_days"])
-                with col3:
-                    st.metric("Travelers", trip["num_travelers"])
-                with col4:
-                    st.metric("Budget", f"${trip['budget']:,.2f}")
-
-                st.markdown("---")
-
-                # Task results
-                st.subheader("Task Results")
-                task_results = trip.get("task_results") or {}
-                for task_type in ["transportation", "hotel", "restaurant", "attraction"]:
-                    result = task_results.get(task_type, {})
-                    status = result.get("status", "unknown")
-                    with st.expander(f"{task_type.title()} — {status}"):
-                        result_data = result.get("result_data")
-                        if result_data:
-                            st.json(result_data)
-                        else:
-                            st.text("No results available")
-
-                # Itinerary
+            # Itinerary (only when completed)
+            if status == "completed":
                 itinerary = trip.get("itinerary")
                 if itinerary:
                     st.markdown("---")
-                    st.subheader("Day-by-Day Itinerary")
+                    st.subheader("📅 Day-by-Day Itinerary")
                     st.metric("Estimated Total Cost", f"${itinerary.get('estimated_total_cost', 0):,.2f}")
 
                     cost_breakdown = itinerary.get("cost_breakdown", {})
@@ -202,8 +173,11 @@ def main():
                                 st.write("**Attractions:**")
                                 for a in day["attractions"]:
                                     st.write(f"  - {a.get('name')} ({a.get('category')}) — ${a.get('total_price', 0):,.2f} — Rating: {a.get('rating')} — {a.get('duration_hours')} hrs")
-            except Exception as e:
-                st.error(f"Failed to load results: {str(e)}")
+            elif status == "failed":
+                st.error("Trip planning failed. Check task results above for details.")
+
+        except Exception as e:
+            st.error(f"Failed to load trip status: {str(e)}")
 
     # Health check
     st.markdown("---")

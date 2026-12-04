@@ -71,13 +71,13 @@ graph TD
     MINIO -->|Store Dataset| DB
     
     %% Styling
-    classDef frontend fill:#e1f5fe,stroke:#01579b,stroke-width:2px
-    classDef api fill:#fff3e0,stroke:#e65100,stroke-width:2px
-    classDef queue fill:#f3e5f5,stroke:#4a148c,stroke-width:2px
-    classDef worker fill:#e8f5e9,stroke:#1b5e20,stroke-width:2px
-    classDef db fill:#ffebee,stroke:#b71c1c,stroke-width:2px
-    classDef cache fill:#f1f8e9,stroke:#33691e,stroke-width:2px
-    classDef storage fill:#fce4ec,stroke:#880e4f,stroke-width:2px
+    classDef frontend fill:#e3f2fd,stroke:#01579b,stroke-width:2px,color:#000
+    classDef api fill:#fff3e0,stroke:#e65100,stroke-width:2px,color:#000
+    classDef queue fill:#f3e5f5,stroke:#4a148c,stroke-width:2px,color:#000
+    classDef worker fill:#e8f5e9,stroke:#1b5e20,stroke-width:2px,color:#000
+    classDef db fill:#ffebee,stroke:#b71c1c,stroke-width:2px,color:#000
+    classDef cache fill:#f1f8e9,stroke:#33691e,stroke-width:2px,color:#000
+    classDef storage fill:#fce4ec,stroke:#880e4f,stroke-width:2px,color:#000
     
     class UI frontend
     class API api

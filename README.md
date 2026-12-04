@@ -10,12 +10,82 @@ A distributed backend service that generates travel itineraries based on user in
 
 ## Architecture
 
-```
-Streamlit Frontend → FastAPI Backend → RabbitMQ → Workers → PostgreSQL
-                              ↑              ↓         ↑
-                              └── Redis ←──┘         │
-                                                     ↓
-                                                MinIO
+```mermaid
+graph TD
+    %% User Interface
+    UI[Streamlit Frontend<br/>Port 8501]
+    
+    %% API Layer
+    API[FastAPI Backend<br/>Port 8000]
+    
+    %% Message Queue
+    MQ[RabbitMQ<br/>Message Queue]
+    
+    %% Workers
+    TW[Transportation<br/>Worker]
+    HW[Hotel<br/>Worker]
+    RW[Restaurant<br/>Worker]
+    AW[Attraction<br/>Worker]
+    
+    %% Aggregator
+    AGG[Aggregator<br/>Itinerary Builder]
+    
+    %% Database
+    DB[(PostgreSQL<br/>Database)]
+    
+    %% Cache
+    CACHE[(Redis<br/>Cache)]
+    
+    %% Storage
+    MINIO[(MinIO<br/>Object Storage)]
+    
+    %% Data Flow
+    UI -->|1. Trip Request| API
+    API -->|2. Store Request| DB
+    API -->|3. Publish Tasks| MQ
+    MQ -->|4a. Transportation| TW
+    MQ -->|4b. Hotel| HW
+    MQ -->|4c. Restaurant| RW
+    MQ -->|4d. Attraction| AW
+    
+    TW -->|5. Check Cache| CACHE
+    HW -->|5. Check Cache| CACHE
+    RW -->|5. Check Cache| CACHE
+    AW -->|5. Check Cache| CACHE
+    
+    TW -.->|Cache Miss| DB
+    HW -.->|Cache Miss| DB
+    RW -.->|Cache Miss| DB
+    AW -.->|Cache Miss| DB
+    
+    TW -->|6. Save Result| DB
+    HW -->|6. Save Result| DB
+    RW -->|6. Save Result| DB
+    AW -->|6. Save Result| DB
+    
+    DB -->|7. All Tasks Done| AGG
+    AGG -->|8. Save Itinerary| DB
+    DB -->|9. Poll Status| API
+    API -->|10. Display Results| UI
+    
+    MINIO -->|Store Dataset| DB
+    
+    %% Styling
+    classDef frontend fill:#e1f5fe,stroke:#01579b,stroke-width:2px
+    classDef api fill:#fff3e0,stroke:#e65100,stroke-width:2px
+    classDef queue fill:#f3e5f5,stroke:#4a148c,stroke-width:2px
+    classDef worker fill:#e8f5e9,stroke:#1b5e20,stroke-width:2px
+    classDef db fill:#ffebee,stroke:#b71c1c,stroke-width:2px
+    classDef cache fill:#f1f8e9,stroke:#33691e,stroke-width:2px
+    classDef storage fill:#fce4ec,stroke:#880e4f,stroke-width:2px
+    
+    class UI frontend
+    class API api
+    class MQ queue
+    class TW,HW,RW,AW worker
+    class DB db
+    class CACHE cache
+    class MINIO storage
 ```
 
 ### Data Flow
@@ -209,11 +279,11 @@ docker compose up -d --scale transportation_worker=4 --scale hotel_worker=4 \
 
 ## Sample Data
 
-The curated dataset covers 15 US cities with:
-- 34 transportation options
-- 50 hotels
-- 51 restaurants
-- 66 attractions
+The curated dataset covers 24 US and international cities with:
+- 58 transportation options
+- 94 hotels
+- 95 restaurants
+- 110 attractions
 
 All data is sample demonstration data stored in PostgreSQL and MinIO.
 

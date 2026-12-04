@@ -23,6 +23,8 @@ import json
 import signal
 import time
 import pika
+from decimal import Decimal
+import psycopg2
 from common.cache import Cache
 from common.db_client import get_connection
 
@@ -68,6 +70,16 @@ class BaseWorker:
             self.channel.stop_consuming()
         if self.connection:
             self.connection.close()
+
+    def _convert_decimals(self, obj):
+        """Recursively convert Decimal objects to float for JSON serialization."""
+        if isinstance(obj, Decimal):
+            return float(obj)
+        elif isinstance(obj, dict):
+            return {k: self._convert_decimals(v) for k, v in obj.items()}
+        elif isinstance(obj, list):
+            return [self._convert_decimals(v) for v in obj]
+        return obj
 
     def _persist_result(self, trip_id, result_data):
         """Save task result to PostgreSQL. Returns True on success."""
@@ -156,6 +168,9 @@ class BaseWorker:
 
         if result is None:
             result = {"error": "No results found", "task_type": self.task_type}
+
+        # Convert Decimal types to float for JSON serialization
+        result = self._convert_decimals(result)
 
         # Store in Redis cache
         self.cache.set(cache_key, result)

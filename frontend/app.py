@@ -59,8 +59,6 @@ def main():
         st.session_state.trip_id = None
     if "submitted" not in st.session_state:
         st.session_state.submitted = False
-    if "poll_count" not in st.session_state:
-        st.session_state.poll_count = 0
 
     # Trip input form
     st.header("Plan Your Trip")
@@ -99,9 +97,8 @@ def main():
                     )
                 st.session_state.trip_id = result["trip_id"]
                 st.session_state.submitted = True
-                st.session_state.poll_count = 0
                 st.success(f"Trip submitted! Trip ID: {result['trip_id']}")
-                st.info("Workers are processing your request. The page will auto-refresh to show progress.")
+                st.info("Workers are processing your request. Click '🔄 Refresh Status' below to check progress — the page will update when workers complete all tasks.")
             except Exception as e:
                 st.error(f"Failed to submit trip: {str(e)}")
 
@@ -109,6 +106,11 @@ def main():
     if st.session_state.submitted and st.session_state.trip_id:
         trip_id = st.session_state.trip_id
         st.info(f"**Trip ID:** {trip_id}")
+
+        col_btn, col_space = st.columns([1, 4])
+        with col_btn:
+            if st.button("🔄 Refresh Status"):
+                pass  # Button click triggers script rerun, re-fetching status
 
         try:
             trip = get_trip_status(trip_id)
@@ -121,12 +123,6 @@ def main():
                 st.error("❌ Trip planning failed.")
             else:
                 st.warning(f"⏳ Status: {status} — workers are processing your tasks")
-                # Auto-refresh while pending (max ~60 polls = ~3 minutes)
-                if st.session_state.poll_count < 60:
-                    st.session_state.poll_count += 1
-                    import time
-                    time.sleep(3)
-                    st.rerun()
 
             # Task results
             st.subheader("Task Results")
